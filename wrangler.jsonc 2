@@ -1,0 +1,10 @@
+{
+  "name": "verbena-christmas-games",
+  "main": "worker.js",
+  "compatibility_date": "2026-01-01",
+  "durable_objects": { "bindings": [{ "name": "GAMES", "class_name": "ChristmasGames" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["ChristmasGames"] }],
+  "workers_dev": true,
+  "preview_urls": false,
+  "keep_vars": true
+}
